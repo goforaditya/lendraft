@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-openai
+langchain-community
+redis
+networkx
+beautifulsoup4
+requests
+python-dotenv
+pydantic
+chromadb
+neo4j
+# cognee  # Commented out to avoid complex install in MVP environment, will interface via code
